@@ -2,9 +2,9 @@
 
 ECG Sensor Classifier is a machine learning project that labels each heartbeat in an ECG recording as **normal** or **abnormal**, and tests whether **training with simulated noise** keeps the model reliable when the signal is noisy. A public dashboard lets anyone inspect the beats, the predictions and the results.
 
-**[Live demo →](https://YOUR-LINK-HERE.streamlit.app)**
+**[Live demo →](https://ecg-sensor-classifier.streamlit.app/)**
 
-![Dashboard screenshot](screenshot.png)
+![Dashboard screenshot](<img width="2740" height="1486" alt="image" src="https://github.com/user-attachments/assets/892a4a01-c492-4a6a-9960-38d6a4177d0b" />)
 
 > Not a medical device. Output is not a diagnosis and must not guide patient care.
 
