@@ -4,7 +4,6 @@ ECG Sensor Classifier is a machine learning project that labels each heartbeat i
 
 **[Live demo →](https://ecg-sensor-classifier.streamlit.app/)**
 
-![Dashboard screenshot](<img width="2740" height="1486" alt="image" src="https://github.com/user-attachments/assets/892a4a01-c492-4a6a-9960-38d6a4177d0b" />)
 
 > Not a medical device. Output is not a diagnosis and must not guide patient care.
 
