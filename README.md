@@ -2,8 +2,9 @@
 
 ECG Sensor Classifier is a machine learning project that labels each heartbeat in an ECG recording as **normal** or **abnormal**, and tests whether **training with simulated noise** keeps the model reliable when the signal is noisy. A public dashboard lets anyone inspect the beats, the predictions and the results.
 
-**[Live demo →](https://ecg-sensor-classifier.streamlit.app/)**
+**[Live demo →](https://YOUR-LINK-HERE.streamlit.app)**
 
+![Dashboard screenshot](screenshot.png)
 
 > Not a medical device. Output is not a diagnosis and must not guide patient care.
 
@@ -18,6 +19,26 @@ That creates predictable problems:
 - Clean-signal scores can hide how fragile a model is
 
 This project measures that gap, and tests one fix: show the model noisy beats while it trains.
+
+## The experiment
+
+The project is built around one controlled comparison, not just "can a neural network classify ECG beats".
+
+**The question:** does training with simulated noise make a heartbeat classifier more reliable when the test signals are noisy?
+
+**The setup:** two models with exactly the same architecture, data, split, optimizer and number of epochs. The only difference is whether random static or baseline drift is added to half of each training batch. Both are then scored on held-out patients, with the same noise added to the test beats at 7 levels for 2 noise types.
+
+Design choices that make the comparison trustworthy:
+
+- **Split by patient, not by beat.** ECG recordings carry patient-specific patterns. If beats are split at random, the same person appears in training and testing, and the model can score well by recognizing that person instead of recognizing abnormal beats. Here each patient sits entirely in train (32), validation (6) or test (6), and the notebook asserts that no patient appears in two splits. Records 201 and 202 are the same person, so they are kept together.
+- **Tune on validation, test once.** The classification threshold and the best training epoch are chosen on validation patients only, then frozen before the test patients are scored.
+- **Use metrics that fit imbalanced data.** Only 8.8% of test beats are abnormal (1,208 of 13,787), so accuracy would look good even for a model that never flags anything. The project reports PR-AUC (random guessing scores 0.088), sensitivity and specificity instead.
+- **Test under distribution shift.** Clean-signal scores can hide fragility. Adding noise to the test beats shows what happens when the signal looks different from the training data. For the clean-trained model, Gaussian noise of just 0.1 drops PR-AUC from 0.558 to 0.220, and it flags nearly every beat as abnormal (sensitivity 0.996, specificity 0.057).
+- **Report the failures too.** On new patients, both models still miss about half of the abnormal beats, and errors are concentrated in a few patients (patient 209 accounts for 492 of 525 false alarms for the clean-trained model).
+
+**What the experiment found:** the noise-trained model scored higher at all 7 noise levels, for both noise types. It also scored higher on clean test beats (PR-AUC 0.685 vs 0.558), though with one run per model that clean-signal gap should be read cautiously. See the results below.
+
+**What it cannot show:** the noise is simulated, there are only 6 test patients and one training run per model, so the gap is indicative rather than statistically proven. See Limitations.
 
 ## What it does
 
