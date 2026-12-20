@@ -1,6 +1,10 @@
 # ECG Sensor Classifier
 
-ECG Sensor Classifier is a machine learning project that labels each heartbeat in an ECG recording as **normal** or **abnormal**, and tests whether **training with simulated noise** keeps the model reliable when the signal is noisy. A public dashboard lets anyone inspect the beats, the predictions and the results.
+ECG Sensor Classifier is a machine learning project exploring how an ECG sensor-based algorithm could classify individual heartbeats as normal or abnormal in real time. Built with PyTorch, the project uses a 1D CNN trained on real hospital ECG recordings to investigate whether training with simulated noise makes predictions more reliable under noisy signal conditions.
+
+Developed, trained, and evaluated on CPU hardware rather than a GPU, exploring the feasibility of lightweight ML inference for resource-constrained ECG sensing applications.
+
+A public dashboard lets anyone inspect the ECG signals, individual heartbeat predictions, model performance, and robustness experiments.
 
 **[Live demo →](https://YOUR-LINK-HERE.streamlit.app)**
 
