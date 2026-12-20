@@ -1,0 +1,235 @@
+{
+  "threshold_baseline": 0.9438535571098328,
+  "threshold_aug": 0.5003297328948975,
+  "noise_baseline": {
+    "Gaussian noise": [
+      {
+        "level": 0.0,
+        "pr_auc": 0.5576050149049903,
+        "sensitivity": 0.4958609271523179,
+        "specificity": 0.9582637729549248
+      },
+      {
+        "level": 0.1,
+        "pr_auc": 0.2200948173832865,
+        "sensitivity": 0.9958609271523179,
+        "specificity": 0.056602273630654266
+      },
+      {
+        "level": 0.2,
+        "pr_auc": 0.09483679654248683,
+        "sensitivity": 1.0,
+        "specificity": 0.0003974878766197631
+      },
+      {
+        "level": 0.4,
+        "pr_auc": 0.08869782019635111,
+        "sensitivity": 1.0,
+        "specificity": 0.0
+      },
+      {
+        "level": 0.6,
+        "pr_auc": 0.08787089986739845,
+        "sensitivity": 1.0,
+        "specificity": 0.0
+      },
+      {
+        "level": 0.8,
+        "pr_auc": 0.08761832859145098,
+        "sensitivity": 1.0,
+        "specificity": 7.949757532395262e-05
+      },
+      {
+        "level": 1.0,
+        "pr_auc": 0.08757023996803205,
+        "sensitivity": 1.0,
+        "specificity": 7.949757532395262e-05
+      }
+    ],
+    "Baseline wander": [
+      {
+        "level": 0.0,
+        "pr_auc": 0.5576050149049903,
+        "sensitivity": 0.4958609271523179,
+        "specificity": 0.9582637729549248
+      },
+      {
+        "level": 0.1,
+        "pr_auc": 0.5457185412288713,
+        "sensitivity": 0.4991721854304636,
+        "specificity": 0.9538914063121074
+      },
+      {
+        "level": 0.2,
+        "pr_auc": 0.5135453103544106,
+        "sensitivity": 0.5008278145695364,
+        "specificity": 0.9426027506161062
+      },
+      {
+        "level": 0.4,
+        "pr_auc": 0.42728820298897224,
+        "sensitivity": 0.5099337748344371,
+        "specificity": 0.890770331504889
+      },
+      {
+        "level": 0.6,
+        "pr_auc": 0.35851036564289684,
+        "sensitivity": 0.5397350993377483,
+        "specificity": 0.8205739724938389
+      },
+      {
+        "level": 0.8,
+        "pr_auc": 0.31442019789865366,
+        "sensitivity": 0.5687086092715232,
+        "specificity": 0.7316161857063359
+      },
+      {
+        "level": 1.0,
+        "pr_auc": 0.2817287186499383,
+        "sensitivity": 0.6150662251655629,
+        "specificity": 0.632403211702043
+      }
+    ]
+  },
+  "noise_aug": {
+    "Gaussian noise": [
+      {
+        "level": 0.0,
+        "pr_auc": 0.6845872856653329,
+        "sensitivity": 0.5413907284768212,
+        "specificity": 0.9891883297559424
+      },
+      {
+        "level": 0.1,
+        "pr_auc": 0.6682999700261611,
+        "sensitivity": 0.5033112582781457,
+        "specificity": 0.9930042133714921
+      },
+      {
+        "level": 0.2,
+        "pr_auc": 0.6297632260680843,
+        "sensitivity": 0.4859271523178808,
+        "specificity": 0.9903807933858018
+      },
+      {
+        "level": 0.4,
+        "pr_auc": 0.5148014857419231,
+        "sensitivity": 0.451158940397351,
+        "specificity": 0.9704269019794897
+      },
+      {
+        "level": 0.6,
+        "pr_auc": 0.41901666047735225,
+        "sensitivity": 0.4105960264900662,
+        "specificity": 0.9472136099848955
+      },
+      {
+        "level": 0.8,
+        "pr_auc": 0.3403386411957691,
+        "sensitivity": 0.41225165562913907,
+        "specificity": 0.9085777883774545
+      },
+      {
+        "level": 1.0,
+        "pr_auc": 0.27964821257840317,
+        "sensitivity": 0.4412251655629139,
+        "specificity": 0.8319421257651641
+      }
+    ],
+    "Baseline wander": [
+      {
+        "level": 0.0,
+        "pr_auc": 0.6845872856653329,
+        "sensitivity": 0.5413907284768212,
+        "specificity": 0.9891883297559424
+      },
+      {
+        "level": 0.1,
+        "pr_auc": 0.6775557850318109,
+        "sensitivity": 0.5372516556291391,
+        "specificity": 0.9884728515780269
+      },
+      {
+        "level": 0.2,
+        "pr_auc": 0.6606184497978612,
+        "sensitivity": 0.5314569536423841,
+        "specificity": 0.9871213927975196
+      },
+      {
+        "level": 0.4,
+        "pr_auc": 0.5905191357986546,
+        "sensitivity": 0.5024834437086093,
+        "specificity": 0.9760712298274903
+      },
+      {
+        "level": 0.6,
+        "pr_auc": 0.48856159673532257,
+        "sensitivity": 0.49834437086092714,
+        "specificity": 0.9332220367278798
+      },
+      {
+        "level": 0.8,
+        "pr_auc": 0.40822285210788745,
+        "sensitivity": 0.5198675496688742,
+        "specificity": 0.8433102790364894
+      },
+      {
+        "level": 1.0,
+        "pr_auc": 0.3641707632605397,
+        "sensitivity": 0.5745033112582781,
+        "specificity": 0.718101597901264
+      }
+    ]
+  },
+  "per_patient_baseline": [
+    {
+      "record": "209",
+      "beats": 3005,
+      "abnormal": 384,
+      "caught": 125,
+      "missed": 259,
+      "false_alarms": 492
+    },
+    {
+      "record": "223",
+      "beats": 2605,
+      "abnormal": 560,
+      "caught": 304,
+      "missed": 256,
+      "false_alarms": 10
+    },
+    {
+      "record": "214",
+      "beats": 2258,
+      "abnormal": 257,
+      "caught": 167,
+      "missed": 90,
+      "false_alarms": 7
+    },
+    {
+      "record": "121",
+      "beats": 1863,
+      "abnormal": 2,
+      "caught": 1,
+      "missed": 1,
+      "false_alarms": 14
+    },
+    {
+      "record": "123",
+      "beats": 1517,
+      "abnormal": 3,
+      "caught": 2,
+      "missed": 1,
+      "false_alarms": 1
+    },
+    {
+      "record": "112",
+      "beats": 2539,
+      "abnormal": 2,
+      "caught": 0,
+      "missed": 2,
+      "false_alarms": 1
+    }
+  ],
+  "random_pr_auc": 0.08761876821517944
+}

@@ -1,0 +1,6 @@
+streamlit==1.50.0
+onnxruntime
+numpy
+pandas
+scipy
+plotly
