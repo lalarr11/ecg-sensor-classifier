@@ -98,4 +98,15 @@ streamlit run app.py
 
 Data: Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng Med Biol 20(3):45-50 (2001). Goldberger AL et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation 101(23):e215-e220 (2000).
 
+@article{PhysioNet-mitdb-1.0.0,
+  author = {Moody, George and Mark, Roger},
+  title = {{MIT-BIH Arrhythmia Database}},
+  journal = {{PhysioNet}},
+  year = {2005},
+  month = feb,
+  note = {Version 1.0.0},
+  doi = {10.13026/C2F305},
+  url = {https://doi.org/10.13026/C2F305}
+}
+
 Project by Lalar Rajpurohit.
